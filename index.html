@@ -76,6 +76,8 @@ em{font-style:normal;font-weight:inherit;color:inherit}
 .h.xl{font-size:14cqw;line-height:.98;letter-spacing:-.045em}
 .h.s{font-size:7cqw;line-height:1.06;letter-spacing:-.03em}
 .display{font-family:'Moranga',Georgia,serif;font-weight:500;font-size:9.4cqw;line-height:1.06;text-wrap:balance}
+.display.gr{font-size:15cqw;line-height:1.02}
+.logo.grande{width:46cqw;margin-top:11cqw}
 .w{display:inline-block}
 .sub{font-size:4.5cqw;line-height:1.35;margin-top:4.6cqw;color:rgba(255,255,255,.86);text-wrap:balance}
 .cifra-wrap{position:relative;margin-top:7cqw;min-height:27cqw;display:flex;align-items:center;justify-content:center}
@@ -310,7 +312,8 @@ const SLIDES = [
       <p class="copete st" data-at="300">Bonda Wrapped ${D.anio}</p>
       <h1 class="h xl">${words(`${D.plataforma}, así fue tu ${D.anio}`, 800, 150)}</h1>
       <p class="sub st" data-at="2300">Un año de beneficios, puntos y reconocimiento. En números.</p>
-      <div class="hint st fade" data-at="3400">Tocá para avanzar <i></i></div>
+      <p class="nota st fade" data-at="2900">${D.cliente} · ${D.periodo} de ${D.anio}</p>
+      <div class="hint st fade" data-at="3600" style="margin-top:7cqw">Tocá para avanzar <i></i></div>
     </div>
     ${foot()}` },
 
@@ -439,22 +442,15 @@ const SLIDES = [
     </div>
     ${foot()}` },
 
-  { dur: 9000, bg: "abajo", html: `
-    <div class="body compacta">
-      <span class="emo xl st pop" data-at="100">🤝</span>
-      <p class="copete st" data-at="200">${D.plataforma} · ${D.anio}</p>
-      <h2 class="display st" data-at="600">Gracias por confiar en Bonda este ${D.anio}</h2>
-      <div class="kv">
-        <div class="st" data-at="2000"><span>Personas ingresaron</span><b>${fmt(D.ingresos.personas)}</b></div>
-        <div class="st" data-at="2350"><span>Canjes</span><b>${fmt(D.canjes.total)}</b></div>
-        <div class="st" data-at="2700"><span>Puntos asignados</span><b>${millones(P.asignados)}</b></div>
-        <div class="st" data-at="3050"><span>Marcas elegidas</span><b>${fmt(D.rubros.marcas)}</b></div>
-      </div>
-      <p class="sub st" data-at="4200">Seguimos trabajando en conjunto para que ${D.anio + 1} tenga más participación, más reconocimiento y más beneficios.</p>
-      <div class="st" data-at="5000" style="margin-top:4.6cqw"><button class="btn" id="otra">Ver de nuevo</button></div>
-      <p class="nota st fade" data-at="5600">Datos de ${D.plataforma} del ${D.periodo} de ${D.anio}.</p>
+  { dur: 9000, bg: "abajo", luz: [900, "llena"], html: `
+    <div class="body">
+      <span class="emo xl st pop" data-at="200">🤝</span>
+      <p class="copete st" data-at="400">${D.plataforma} · ${D.anio}</p>
+      <h2 class="display gr">${words("Gracias por confiar en Bonda", 900, 170)}</h2>
+      <p class="sub st" data-at="2700">¡Felices fiestas! Nos vemos en ${D.anio + 1} con más beneficios.</p>
+      <div class="logo grande st pop" data-at="3500" role="img" aria-label="Bonda"></div>
     </div>
-    ${foot()}` }
+    <div class="foot"><div class="st fade" data-at="4600"><button class="btn" id="otra">Ver de nuevo</button></div></div>` }
 ];
 
 /* ---------- motor ---------- */
