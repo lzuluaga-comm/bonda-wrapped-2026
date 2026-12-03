@@ -326,7 +326,6 @@ const SLIDES = [
       ${cifra(D.ingresos.personas, 5000)}
       <p class="cifra-label st" data-at="5500">personas ingresaron a ${D.plataforma}</p>
       <p class="frase st" data-at="7600">Entre todas sumaron <b>${fmt(D.ingresos.visitas)} visitas</b> al sitio.</p>
-      <p class="nota st fade" data-at="8300">${D.ingresos.nota}</p>
     </div>
     ${foot()}` },
 
@@ -357,7 +356,6 @@ const SLIDES = [
       </div>
       <div class="meses st fade" data-at="1900">${MESES.map((m, i) => `<span${i === pico ? ` class="pico"` : ""}>${m}</span>`).join("")}</div>
       <p class="cifra-label st" data-at="5700" style="margin-top:7cqw">${MESES_L[pico]} fue el mes más activo: ${fmt(maxMes)} canjes <span class="emo">🔥</span></p>
-      <p class="nota st fade" data-at="6600">${MESES_L[D.mesParcial]}: datos al 3/12.</p>
     </div>
     ${foot()}` },
 
@@ -393,7 +391,6 @@ const SLIDES = [
         ${P.motivos.map(([m, pts, per, e], i) => `<li class="st${i < 2 ? " top" : ""}" data-at="${i < 2 ? 5200 + (1 - i) * 1300 : 2000 + (5 - i) * 500}">
           <span class="mo"><span class="emo">${e}</span> ${m}<span class="pe">${fmt(per)} personas</span></span><span class="pu">${i < 2 ? millones(pts) : fmt(pts)}</span></li>`).join("")}
       </ul>
-      <p class="nota st fade" data-at="7600">Principales motivos de asignación. M = millones.</p>
     </div>
     ${foot()}` },
 
@@ -438,7 +435,6 @@ const SLIDES = [
         ${D.rubros.lista.map(([r, v], i) => `<div class="rubro st" data-at="${2400 + i * 550}" style="--w:${(v / maxRubro * 100).toFixed(1)}%">
           <div class="fila"><b>${r}</b><span>${fmt(v)}</span></div><div class="pista"><i></i></div></div>`).join("")}
       </div>
-      <p class="nota st fade" data-at="5800">Canjes de descuentos por rubro principal.</p>
     </div>
     ${foot()}` },
 
